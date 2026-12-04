@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'NuggetSDK'
-  s.version          = '4.5.54'
+  s.version          = '4.6.99-NuggetTest'
   s.summary          = 'The Nugget SDK for iOS.'
   s.description      = <<-DESC
                      A longer description of NuggetSDK.
@@ -29,8 +29,8 @@ Pod::Spec.new do |s|
     }
 
     echo "Downloading and unzipping Nugget..."
-    curl -L https://github.com/Zomato-Nugget/nugget-sdk-ios/releases/download/4.5.54-Nugget/Nugget.xcframework.zip -o Nugget.xcframework.zip
-    verify_checksum "Nugget.xcframework.zip" "8c96c2037430bf1aed10c85ab4185d47b7618002af41d287fcd460ebbbcec712"
+    curl -L https://github.com/kishansoni-cmd/nugget-sdk-ios/releases/download/4.6.99-NuggetTest/Nugget.xcframework.zip -o Nugget.xcframework.zip
+    verify_checksum "Nugget.xcframework.zip" "f419daf86af8a98ab53afceef396f7a8e270a48207a6f7985b2fcbeb65e34b48"
     unzip -o Nugget.xcframework.zip
     rm Nugget.xcframework.zip
   CMD
